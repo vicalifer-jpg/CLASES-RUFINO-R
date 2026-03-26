@@ -1,0 +1,30 @@
+a = 5
+b = 4
+c = a+b
+d = 'Hola'
+f = "2"
+class(a)
+k = TRUE
+class(k)
+h = 34.234
+class(h)
+is.numeric(a)
+is.numeric(d)
+is.character(d)
+is.logical(k)
+l=as.numeric(f)
+class(l)
+x = 10
+y=2
+z = x * y
+print(z)
+x%%y
+
+s = TRUE
+m = TRUE
+s==m
+!s==m
+s & m
+s | m
+pi
+abs(-3)
